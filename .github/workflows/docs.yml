@@ -23,11 +23,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install mkdocs-material
       - run: mkdocs build --strict
+      - name: Generate /api/v1/status.json
+        uses: kreier/status-api/.github/actions/generate-status@main
+        with:
+          site_dir: 'site'
+          build_type: 'mkdocs'
+          source_path: '.'
+
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
