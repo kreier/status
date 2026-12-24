@@ -1,5 +1,8 @@
 # status
 
+![GitHub License](https://img.shields.io/github/license/kreier/status)
+![GitHub Release](https://img.shields.io/github/v/release/kreier/status)
+
 A lightweight host status service and dashboard for physical and virtual machines (e.g. TV boxes with Rockchip RK3229 or Amlogic S905W running Armbian, Raspberry Pis, home servers). Distributed as a multi-architecture container via GitHub Container Registry (`ghcr.io/kreier/status`).
 
 - 📖 **Documentation:** [kreier.github.io/status](https://kreier.github.io/status/)
